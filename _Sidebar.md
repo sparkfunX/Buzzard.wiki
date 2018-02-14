@@ -1,4 +1,4 @@
-<span style="text-align: center;>
+<span style="text-align: center;">
 <img src="https://sparkfunx.github.io/Buzzard/logo-1-gray.png" alt="Buzzard logo" width="100px">
 </span>
 ***
