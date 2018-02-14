@@ -1,5 +1,5 @@
 <div style="background-color: #f6f6f6;">
-<img src="https://sparkfunx.github.io/Buzzard/logo-1-gray.png" alt="Buzzard logo">
+<img src="https://sparkfunx.github.io/Buzzard/logo-1-gray.png" alt="Buzzard logo" width="100px">
 </div>
 [Home](https://github.com/sparkfunX/Buzzard/wiki)<br/><br/>
 T͟o͟o͟l͟s͟
