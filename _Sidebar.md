@@ -1,6 +1,3 @@
-<p align="center">
-<img src="https://sparkfunx.github.io/Buzzard/logo-1-gray.png" alt="Buzzard logo" width="100px">
-</p>
 <h3 align="center">Buzzard EAGLE Tools</h3>
 
 ***
