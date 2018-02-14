@@ -1,5 +1,5 @@
 <br/>
-<h3 align="center">Buzzard EAGLE Tools</h3>
+<p align="center">Buzzard EAGLE Tools</p>
 
 ***
 
