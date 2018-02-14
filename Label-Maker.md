@@ -32,5 +32,17 @@ Each Pop Label maintains its own properties, so your library can contain labels 
 
 ![close up of the property controls including font, font-size, vertical offset, left and right cap style and sharpness controls ](https://sparkfunx.github.io/Buzzard/tutorial/LabelMakerFonts.PNG)
 
-<h3>Font</h3>
-The available fonts are a selection of [Google Fonts](https://fonts.google.com/) which are bold enough to be resolved in printing at small sizes. 
+#### Font
+The available fonts are a selection of [Google Fonts](https://fonts.google.com/) which are bold enough to be resolved in printing at small sizes. Depending on the speed of your internet connection, you may need to select a font more than once before it is properly rendered.
+
+#### Font Size
+This property controls the size of the label text in proportion to the label itself. If this size is set too small, it may affect the legibility and abrasion resistance of the printed silkscreen. If it is too large, it may overrun the label.
+
+#### Vertical Offset
+This property controls the vertical position of the label text which is useful for centering the text after the font or size has been changed.
+
+#### Left and Right Cap Style
+These "caps" change the shape of the label. They are both set to "rounded" by default, giving the label a capsule shape. There are five styles of end cap: square, rounded, pointer, backslash and forwardslash. Combining these end caps allows you to make a large variety of flag styles.
+
+#### Sharpness
+This control
