@@ -22,7 +22,7 @@ To generate more than one label at once, simply follow your text with a comma (,
 
 ![A list of pink Pop Labels are shown underneath the text entry field](https://sparkfunx.github.io/Buzzard/tutorial/LabelMakerPops.PNG)
 
-To generate the library file, click the "Download EAGLE Library" button and a file called "buzzard_labels.lbr" will begin downloading. Simply "use" this library file in your EAGLE project and you will be able to add each label as a footprint. As part of the library generation process, each label is given a schematic component which consists of the label's text minus special characters and spaces. 
+To generate the library file, click the "Download EAGLE Library" button and a file called "buzzard_labels.lbr" will begin downloading. Simply "use" this library file in your EAGLE project and you will be able to add each label as a device. As part of the library generation process, each label is given a schematic symbol which consists of the label's text minus special characters and spaces. 
 
 ![close up of the library download button and EAGLE Scale Factor adjustment](https://sparkfunx.github.io/Buzzard/tutorial/LabelMakerEAGLE.PNG)
 
@@ -47,3 +47,18 @@ These "caps" change the shape of the label. They are both set to "rounded" by de
 #### Sharpness
 This control adjusts the threshold cutoff for the function which reduces the softened edges to 1-bit color (as required for silk screening) It may sound abstract but if you play with it a little, the utility becomes clear. Use it to improve the legibility of your label text. 
 
+Underneath these property controls, you'll find the EAGLE Scale Factor which controls what size your labels will be in real life. The EAGLE Scale Factor is technically given in "millimeters per canvas pixel" but it's much easier to think of it as an abstract scalar and adjust it while watching the "real size" readout. It's also helpful to keep in mind that all labels with the same Scale Factor will share the same real-world height.
+
+![Close up view of the "Invert Preview" and "Show XML" checkbox controls](https://sparkfunx.github.io/Buzzard/tutorial/LabelMakerVIEWS.PNG)
+
+Finally there are a pair of checkbox controls which I found useful in debugging so I left them in. The "Invert Preview" control simply inverts the color of the canvas object which may be useful if your silkscreen is a lighter color than your solder mask. The state of this checkbox will not affect the EAGLE rendered output. The "Show XML" checkbox will produce a text field containing the EAGLE XML output of the currently previewed label. This output can be copy/pasted into an EAGLE board file (but will lack the grouping afforded by a library, making the rendered object difficult to move and rotate)
+
+<h2>Technical Details</h2>
+
+Labels are rendered into EAGLE XML using a rastering technique similar to EAGLE's BMP importer. When you enter text in the "label text" field, it's rendered onto an HTML5 canvas object along with a rectangle of equal length and fixed height. The end caps are stored in the tool's source as base64 encoded PNG images which are rendered onto the canvas after the text. The entire canvas object is then reduced to 1-bit color using a very simple threshold function. After the canvas is ready for export to EAGLE, it is cropped to the size of the label and rasterized. 
+
+The rastering function iterates through each pixel of the cropped canvas object and determines whether each pixel is the start or end of a rectangle. Each rectangle object represents a string of consecutive same-color pixels. The rectangles are sized according to the Scale Factor and when they're rendered by EAGLE, they produce a pixel perfect reproduction of the canvas object. This approach is bloated, but it avoids the difficult problem of slicing nested polygons before importing them into EAGLE, as EAGLE's XML vector format does not support nested polygons. 
+
+The properties of a label, as well as the EAGLE XML output, are stored as data attributes of the ".popLabel" class objects at creation. For this reason, as because web fonts take time to load in, it is possible to "beat" the canvas rendering function and press comma (,) thus storing a malformed XML output with the Pop Label. Fortunately, the properties are also stored and Pop Labels are always re-rendered when they're "popped" out of the list. 
+
+Unicode characters are at least partially supported as a natural consequence of HTML5 and typeface support. EAGLE, of course, is unaware of the Unicode once it's been rasterized. All Label, Device and Symbol names are sanitized of spaces (replaced with underscores) and other non-alphanumerics (replaced with pound signs) so that EAGLE doesn't throw a fit.
