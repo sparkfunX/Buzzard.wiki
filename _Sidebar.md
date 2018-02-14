@@ -1,4 +1,4 @@
-<div style="background-color: #f6f6f6;">
+<div style="background-color: #f6f6f6; text-align: center;">
 <img src="https://sparkfunx.github.io/Buzzard/logo-1-gray.png" alt="Buzzard logo" width="100px">
 </div>
 [Home](https://github.com/sparkfunX/Buzzard/wiki)<br/><br/>
