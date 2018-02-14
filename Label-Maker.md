@@ -1,6 +1,6 @@
 <h2>Getting Started</h2>
 
-The Buzzard Label Maker is designed for speed: It should allow you to quickly create as many silkscreen flags as you need, export them into a library file and get back into EAGLE. When you open the Label Maker, your interface should look like this: 
+The [Buzzard Label Maker](https://sparkfunx.github.io/Buzzard/) is designed for speed: It should allow you to quickly create as many silkscreen flags as you need, export them into a library file and get back into EAGLE. When you open the Label Maker, your interface should look like this: 
 
 ![Label Maker Interface showing a preview canvas on the left and some form fields on the right](https://sparkfunx.github.io/Buzzard/tutorial/LabelMakerInterface.PNG)
 
