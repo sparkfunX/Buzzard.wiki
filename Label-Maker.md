@@ -1,3 +1,5 @@
+<h2>Getting Started</h2>
+
 The Buzzard Label Maker is designed for speed: It should allow you to quickly create as many silkscreen flags as you need, export them into a library file and get back into EAGLE. When you open the Label Maker, your interface should look like this: 
 
 ![Label Maker Interface showing a preview canvas on the left and some form fields on the right](https://sparkfunx.github.io/Buzzard/tutorial/LabelMakerInterface.PNG)
@@ -16,10 +18,19 @@ Customizing your labels is as simple as typing into the "Label Text" field. You 
 
 To generate more than one label at once, simply follow your text with a comma (,) and a new label will be started. The label preceding the comma will be added to the list of "Pop Labels" below the label text field. If you'd like to edit a label, simply click on the Pop Label and it will pop out into the text field (whatever is in the text field, consequently, will be popped into a Pop Label) To remove a Pop Label from your library, simply hover over the Pop Label until you see the circular minus bubble and click on the bubble. You can enter as many labels as you want and they will be combined into a single library file! 
 
+**Careful!** All of the rasterized EAGLE library XML is stored as a data attribute of the Pop Label when it is created. This means that if you press comma (,) BEFORE the label has loaded in the preview canvas, the label will not be rendered correctly in your library file. This is easy to correct by simply clicking on your Pop Label and giving it a moment to render before popping it back into the list.
+
 ![A list of pink Pop Labels are shown underneath the text entry field](https://sparkfunx.github.io/Buzzard/tutorial/LabelMakerPops.PNG)
 
 To generate the library file, click the "Download EAGLE Library" button and a file called "buzzard_labels.lbr" will begin downloading. Simply "use" this library file in your EAGLE project and you will be able to add each label as a footprint. As part of the library generation process, each label is given a schematic component which consists of the label's text minus special characters and spaces. 
 
-![close up of the library download button and EAGLE Scale Factor adjustment](LabelMakerEAGLE.PNG)
+![close up of the library download button and EAGLE Scale Factor adjustment](https://sparkfunx.github.io/Buzzard/tutorial/LabelMakerEAGLE.PNG)
 
-Each Pop Label maintains its own properties, so your library can contain labels with different shapes, sizes and font-faces.
+<h2>Advanced Properties</h2>
+
+Each Pop Label maintains its own properties, so your library can contain labels with different shapes, sizes and font-faces. A number of property controls on the right side of the interface allow you to customize the look and feel of your labels.
+
+![close up of the property controls including font, font-size, vertical offset, left and right cap style and sharpness controls ](https://sparkfunx.github.io/Buzzard/tutorial/LabelMakerFonts.PNG)
+
+<h3>Font</h3>
+The available fonts are a selection of [Google Fonts](https://fonts.google.com/) which are bold enough to be resolved in printing at small sizes. 
