@@ -45,4 +45,5 @@ This property controls the vertical position of the label text which is useful f
 These "caps" change the shape of the label. They are both set to "rounded" by default, giving the label a capsule shape. There are five styles of end cap: square, rounded, pointer, backslash and forwardslash. Combining these end caps allows you to make a large variety of flag styles.
 
 #### Sharpness
-This control
+This control adjusts the threshold cutoff for the function which reduces the softened edges to 1-bit color (as required for silk screening) It may sound abstract but if you play with it a little, the utility becomes clear. Use it to improve the legibility of your label text. 
+
