@@ -8,7 +8,7 @@ There are a lot of knobs and switches for tuning your labels to look the way to 
 
 <h2>Basic Operation</h2>
 
-Using the default settings, Buzzard will produce capsule-shaped silkscreen flags with a height of 2.46 millimeters. This size makes the text itself roughly equivalent to EAGLE's vector font at size 0.07, a common label size. 
+Using the default settings, Buzzard will produce capsule-shaped silkscreen flags with a height of 1.64 millimeters. This size makes the text itself roughly equivalent to EAGLE's vector font at size 0.04, a common label size. In fact, you should find that EAGLE's vector font size is roughly equivalent to Buzzard's Scale Factor.
 
 ![Comparison of Label Maker defaults and EAGLE default silkscreen sizes](https://sparkfunx.github.io/Buzzard/tutorial/LabelMakerCOMPARE.PNG)
 
