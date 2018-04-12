@@ -2,7 +2,7 @@
 
 The [Buzzard Label Maker](https://sparkfunx.github.io/Buzzard/) is designed for speed: It should allow you to quickly create as many silkscreen flags as you need, export them into a library file and get back into EAGLE. When you open the Label Maker, your interface should look like this: 
 
-![Label Maker Interface showing a preview canvas on the left and some form fields on the right](https://sparkfunx.github.io/Buzzard/tutorial/LabelMakerInterface.PNG)
+![Label Maker Interface showing a preview canvas on the left and some form fields on the right](https://sparkfunx.github.io/Buzzard/tutorial/LabelMakerInterfacev2.PNG)
 
 There are a lot of knobs and switches for tuning your labels to look the way to like them, but if all you want is rounded labels all the same size in readable typeface, you really just need to type a few things and click a button...
 
@@ -24,7 +24,7 @@ To generate more than one label at once, simply follow your text with a comma (,
 
 To generate the library file, click the "Download EAGLE Library" button and a file called "buzzard_labels.lbr" will begin downloading. Simply "use" this library file in your EAGLE project and you will be able to add each label as a device. As part of the library generation process, each label is given a schematic symbol which consists of the label's text minus special characters and spaces. 
 
-![close up of the library download button and EAGLE Scale Factor adjustment](https://sparkfunx.github.io/Buzzard/tutorial/LabelMakerEAGLE.PNG)
+![close up of the library download button and EAGLE Scale Factor adjustment](https://sparkfunx.github.io/Buzzard/tutorial/LabelMakerEAGLEv2.PNG)
 
 <h2>Advanced Properties</h2>
 
