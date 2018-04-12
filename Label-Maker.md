@@ -47,6 +47,9 @@ These "caps" change the shape of the label. They are both set to "rounded" by de
 #### Sharpness
 This control adjusts the threshold cutoff for the function which reduces the softened edges to 1-bit color (as required for silk screening) It may sound abstract but if you play with it a little, the utility becomes clear. Use it to improve the legibility of your label text. 
 
+#### Text Only
+This checkbox allows you to turn off the flag portion of the label and generate rasterized text strings only. This attribute "sticks" to the pop-label to which it is applied so you can mix and match flag labels with text only labels in the same library.
+
 Underneath these property controls, you'll find the EAGLE Scale Factor which controls what size your labels will be in real life. The EAGLE Scale Factor is technically given in "millimeters per canvas pixel" but it's much easier to think of it as an abstract scalar and adjust it while watching the "real size" readout. It's also helpful to keep in mind that all labels with the same Scale Factor will share the same real-world height.
 
 ![Close up view of the "Invert Preview" and "Show XML" checkbox controls](https://sparkfunx.github.io/Buzzard/tutorial/LabelMakerVIEWS.PNG)
