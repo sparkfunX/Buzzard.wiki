@@ -10,4 +10,12 @@ When you open the Image Importer, you'll find a preview pane on the left side th
 
 To begin, choose the image file that you want to import. The tool should support any image type that your browser will render into a canvas object including JPG, GIF, BMP, PNG, SVG and more. After you've selected your file, nothing will appear in the preview pane until you've chosen a layer to render. Since we're importing to the silkscreen layer, check the "Render" box under the silkscreen controls. You should notice that your image is now in the preview pane. By default, Buzzard will render the silkscreen layer in white and the soldermask layer in black. You can change both of these by clicking on the color select boxes under each control. Note, however, that this feature is intended for preview only and has no effect on the color of the manufactured product, which will depend on the capabilities of your fab-house. 
 
-If you choose to render only the silkscreen layer, Buzzard will change the background to emulate the look of your silkscreen on top of soldermask. Because silkscreen is a single color process, your image has been reduced to a single color using a threshold function. You can adjust the sensitivity of the threshold function using the slider under the silkscreen controls until your image looks the way you intend. 
+![Image Importer Interface showing the SparkFun flame logo in the preview pane](https://sparkfunx.github.io/Buzzard/tutorial/ImgImportSilk1.PNG)
+
+If you choose to render only the silkscreen layer, Buzzard will change the background to emulate the look of your silkscreen on top of soldermask. Because silkscreen is a single color process, your image has been reduced to a single color using a threshold function. You can adjust the sensitivity of the threshold function using the slider under the silkscreen controls until your image looks the way you intend. You also have the option of inverting the threshold function depending on what you're trying to achieve. 
+
+By default, Buzzard will assume that the longest dimension of your image is 405mm long and will calculate the other dimension in order to maintain the original aspect ratio of the input image. Changing either dimension will scale the output image while maintaining its output ratio. 
+
+Clicking the "Download EAGLE Library" button will create an EAGLE library file named after the input filename and containing a single device which is your output image.
+
+![SparkFun flame logo in EAGLE board editor](https://sparkfunx.github.io/Buzzard/tutorial/ImgImportSilkResult.PNG)
