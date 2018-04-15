@@ -33,3 +33,7 @@ Because of the stacking order of the layers, it's often a good idea to start bui
 It's suggested that you adjust the threshold of this layer before moving on to the next, but you can check "Render" on all layers at once and then adjust their respective threshold functions if you like. Next, we'll add the soldermask layer:
 
 ![Drawing of a Pembroke Welsh Corgi processed through a threshold function and presented in an orange and black](https://sparkfunx.github.io/Buzzard/tutorial/ImgImportmask2.PNG)
+
+Finally, you can add the silkscreen layer. In this example the best effect was achieved by inverting the silkscreen layer:
+
+![Drawing of a Pembroke Welsh Corgi processed through a threshold function and presented in an orange, white and black](https://sparkfunx.github.io/Buzzard/tutorial/ImgImportsilk2.PNG)
