@@ -16,6 +16,8 @@ If you choose to render only the silkscreen layer, Buzzard will change the backg
 
 By default, Buzzard will assume that the longest dimension of your image is 405mm long and will calculate the other dimension in order to maintain the original aspect ratio of the input image. Changing either dimension will scale the output image while maintaining its output ratio. 
 
+![Close up of the size adjustment fields of the Image Import tool: two number fields labeled "output size(mm)"](https://sparkfunx.github.io/Buzzard/tutorial/ImgImportSize.PNG)
+
 Clicking the "Download EAGLE Library" button will create an EAGLE library file named after the input filename and containing a single device which is your output image.
 
 ![SparkFun flame logo in EAGLE board editor](https://sparkfunx.github.io/Buzzard/tutorial/ImgImportSilkResult.PNG)
