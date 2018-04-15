@@ -19,3 +19,14 @@ By default, Buzzard will assume that the longest dimension of your image is 405m
 Clicking the "Download EAGLE Library" button will create an EAGLE library file named after the input filename and containing a single device which is your output image.
 
 ![SparkFun flame logo in EAGLE board editor](https://sparkfunx.github.io/Buzzard/tutorial/ImgImportSilkResult.PNG)
+
+<h2>PCB Painting</h2>
+
+Representing more complex images and design assets on PCB requires the use of not only the silkscreen layer but also the soldermask and copper layers. Begin by opening an image file to import, we'll be using this adorable drawing of a very good dog:
+
+![Drawing of a Pembroke Welsh Corgi in the style of Japanese Animation](https://sparkfunx.github.io/Buzzard/tutorial/2_Ein2.PNG)
+
+Because of the stacking order of the layers, it's often a good idea to start building your output image from the copper layer. Checking the "Render" box under the copper layer controls should present you with your image in a "copper" color:
+
+![Drawing of a Pembroke Welsh Corgi processed through a threshold function and presented in an orange hue](https://sparkfunx.github.io/Buzzard/tutorial/ImgImportcopper2.PNG)
+
