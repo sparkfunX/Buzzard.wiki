@@ -48,4 +48,6 @@ Or like this when ordered from traditional fabrication services:
 
 ![Drawing of a Pembroke Welsh Corgi processed through a threshold function and presented in grey, white and green](https://sparkfunx.github.io/Buzzard/tutorial/ImgImport-common.PNG)
 
-But any color combination can be achieved if you find the right manufacturer. 
+But any color combination can be achieved if you find the right manufacturer. The resulting EAGLE library will contain a single device named after the input image file with a footprint that looks like this:
+
+![Drawing of a Pembroke Welsh Corgi rendered in the EAGLE board layout editor](https://sparkfunx.github.io/Buzzard/tutorial/ImgImportresult2.PNG)
