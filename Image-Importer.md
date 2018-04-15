@@ -32,8 +32,18 @@ Because of the stacking order of the layers, it's often a good idea to start bui
 
 It's suggested that you adjust the threshold of this layer before moving on to the next, but you can check "Render" on all layers at once and then adjust their respective threshold functions if you like. Next, we'll add the soldermask layer:
 
-![Drawing of a Pembroke Welsh Corgi processed through a threshold function and presented in an orange and black](https://sparkfunx.github.io/Buzzard/tutorial/ImgImportmask2.PNG)
+![Drawing of a Pembroke Welsh Corgi processed through a threshold function and presented in orange and black](https://sparkfunx.github.io/Buzzard/tutorial/ImgImportmask2.PNG)
 
 Finally, you can add the silkscreen layer. In this example the best effect was achieved by inverting the silkscreen layer:
 
-![Drawing of a Pembroke Welsh Corgi processed through a threshold function and presented in an orange, white and black](https://sparkfunx.github.io/Buzzard/tutorial/ImgImportsilk2.PNG)
+![Drawing of a Pembroke Welsh Corgi processed through a threshold function and presented in orange, white and black](https://sparkfunx.github.io/Buzzard/tutorial/ImgImportsilk2.PNG)
+
+The color that Buzzard uses for bare copper finish complements the image rather well in this case, but again you have to remember that the color of the final physical object will depend on your fab-house. This same image is likely to look like this if ordered through [OSH-Park](https://oshpark.com/)
+
+![Drawing of a Pembroke Welsh Corgi processed through a threshold function and presented in gold, white and purple](https://sparkfunx.github.io/Buzzard/tutorial/ImgImport-OSH.PNG)
+
+Or like this when ordered from traditional fabrication services:
+
+![Drawing of a Pembroke Welsh Corgi processed through a threshold function and presented in grey, white and green](https://sparkfunx.github.io/Buzzard/tutorial/ImgImport-common.PNG)
+
+But any color combination can be achieved if you find the right manufacturer. 
