@@ -51,3 +51,10 @@ Or like this when ordered from traditional fabrication services:
 But any color combination can be achieved if you find the right manufacturer. The resulting EAGLE library will contain a single device named after the input image file with a footprint that looks like this:
 
 ![Drawing of a Pembroke Welsh Corgi rendered in the EAGLE board layout editor](https://sparkfunx.github.io/Buzzard/tutorial/ImgImportresult2.PNG)
+
+<h2>Manufacturing Limitations</h2>
+
+Buzzard will happily generate completely impractical footprints that may violate your manufacturer's spec. Expect to lose any very small silkscreen features, for instance. That being said, SparkX has been pleasantly surprised by our fab-house's ability to resolve very small features. 
+
+In order to create the "soldermask" layer, Buzzard actually inverts the soldermask as seen in the preview pane and generates a "tStop" layer. This means that although your image may appear to be floating in a sea of bare FR-4, the tStop layer only extends to the bounding box of your image and it will be surrounded by soldermask in the manufactured product (unless you add surrounding tStop in the board editor) Most fab-houses will not place silkscreen over bare copper or FR-4. for this reason Buzzard automatically subtracts your silkscreen layer from the tStop so that any silkscreen islands surrounded by copper or FR-4 will be backed with soldermask. It's not uncommon for minor registration errors to occur between the soldermask and silkscreen layers in fabrication. 
+
