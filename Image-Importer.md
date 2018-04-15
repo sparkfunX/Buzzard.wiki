@@ -60,3 +60,8 @@ In order to create the "soldermask" layer, Buzzard actually inverts the solderma
 
 Also keep in mind that many board houses reserve the right to change your surface finish if it better serves their process. The color difference between ENIG and HASL is significant, so be sure to order carefully.
 
+<h2>Technical Details</h2>
+
+Images are rendered into EAGLE XML using a rastering technique similar to EAGLE's BMP importer.
+
+The rastering function iterates through each pixel of the cropped canvas object and determines whether each pixel is the start or end of a rectangle. Each rectangle object represents a string of consecutive same-color pixels. The rectangles are sized according to the Scale Factor and when they're rendered by EAGLE, they produce a pixel perfect reproduction of the canvas object. This approach is bloated, but it avoids the difficult problem of slicing nested polygons before importing them into EAGLE, as EAGLE's XML vector format does not support nested polygons. 
