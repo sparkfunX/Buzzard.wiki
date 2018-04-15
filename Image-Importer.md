@@ -58,3 +58,5 @@ Buzzard will happily generate completely impractical footprints that may violate
 
 In order to create the "soldermask" layer, Buzzard actually inverts the soldermask as seen in the preview pane and generates a "tStop" layer. This means that although your image may appear to be floating in a sea of bare FR-4, the tStop layer only extends to the bounding box of your image and it will be surrounded by soldermask in the manufactured product (unless you add surrounding tStop in the board editor) Most fab-houses will not place silkscreen over bare copper or FR-4. for this reason Buzzard automatically subtracts your silkscreen layer from the tStop so that any silkscreen islands surrounded by copper or FR-4 will be backed with soldermask. It's not uncommon for minor registration errors to occur between the soldermask and silkscreen layers in fabrication. 
 
+Also keep in mind that many board houses reserve the right to change your surface finish if it better serves their process. The color difference between ENIG and HASL is significant, so be sure to order carefully.
+
