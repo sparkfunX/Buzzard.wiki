@@ -7,3 +7,7 @@ When you open the Image Importer, you'll find a preview pane on the left side th
 ![Image Importer Interface showing a preview canvas on the left and some form fields on the right](https://sparkfunx.github.io/Buzzard/tutorial/ImgImportInterface.PNG)
 
 <h2>Basic Silkscreen Import</h2>
+
+To begin, choose the image file that you want to import. The tool should support any image type that your browser will render into a canvas object including JPG, GIF, BMP, PNG, SVG and more. After you've selected your file, nothing will appear in the preview pane until you've chosen a layer to render. Since we're importing to the silkscreen layer, check the "Render" box under the silkscreen controls. You should notice that your image is now in the preview pane. By default, Buzzard will render the silkscreen layer in white and the soldermask layer in black. You can change both of these by clicking on the color select boxes under each control. Note, however, that this feature is intended for preview only and has no effect on the color of the manufactured product, which will depend on the capabilities of your fab-house. 
+
+If you choose to render only the silkscreen layer, Buzzard will change the background 
