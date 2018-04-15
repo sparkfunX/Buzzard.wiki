@@ -24,7 +24,7 @@ Clicking the "Download EAGLE Library" button will create an EAGLE library file n
 
 Representing more complex images and design assets on PCB requires the use of not only the silkscreen layer but also the soldermask and copper layers. Begin by opening an image file to import, we'll be using this adorable drawing of a very good dog:
 
-![Drawing of a Pembroke Welsh Corgi in the style of Japanese Animation](https://sparkfunx.github.io/Buzzard/tutorial/2_Ein2.PNG)
+![Drawing of a Pembroke Welsh Corgi in the style of Japanese Animation](https://sparkfunx.github.io/Buzzard/tutorial/2_Ein2.png)
 
 Because of the stacking order of the layers, it's often a good idea to start building your output image from the copper layer. Checking the "Render" box under the copper layer controls should present you with your image in a "copper" color:
 
